@@ -1207,7 +1207,7 @@
             // Update referral link
             const refCode = userData.username || userId.substring(0, 8);
             const baseUrl = window.location.origin;
-            referralLink.textContent = `${baseUrl}/ref/${refCode}`;
+            referralLink.textContent = `${baseUrl}/?ref=${refCode}`;
             
             // Update referral stats
             const totalReferrals = userData.referralsCount || 0;
